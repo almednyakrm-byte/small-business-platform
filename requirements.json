@@ -1,0 +1,42 @@
+{
+  "project_name": "منصة إدارة الأعمال کوچک",
+  "project_type": "erp",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "المبيعات",
+    "المحركات",
+    "المشاريع"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_المبيعات",
+    "list_المحركات",
+    "list_المشاريع",
+    "create_المبيعات",
+    "create_المحركات",
+    "create_المشاريع"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login"
+    ],
+    "user": [
+      "index",
+      "list_المبيعات",
+      "list_المحركات",
+      "list_المشاريع"
+    ],
+    "admin": [
+      "index",
+      "list_المبيعات",
+      "list_المحركات",
+      "list_المشاريع",
+      "create_المبيعات",
+      "create_المحركات",
+      "create_المشاريع"
+    ]
+  }
+}
